@@ -15,7 +15,7 @@
 
 每局依据本局种子确定性地生成 60 件混沌遗物（20 普通 / 20 罕见 / 20 稀有）替换随机遗物掉落；采用点数预算制，正面词条消耗点数，负面词条返还点数以换取更强组合。
 
-- **Current Version**: `0.5.10`（rebuilt & verified against Slay the Spire 2 **`v0.114.0`**, `min_game_version: 0.111.0`）
+- **Current Version**: `0.5.10`（built & verified against Slay the Spire 2 **`v0.114.0`**; `min_game_version: 0.111.0` is retained from earlier releases, **has not been runtime-verified on pre-`0.114.0` hosts, and may fail to load on older hosts (`[U]`)** because its `IsAllowedInternal` override relies on newer host API — players on older game builds should upgrade to `v0.114.0`）
 - **Steam Workshop**: [3798163198](https://steamcommunity.com/sharedfiles/filedetails/?id=3798163198)
 - **Dependency**: [BaseLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127) `>= 3.4.5`（不依赖 Auto-Anthonyology，可自由同装）
 - **联机提示**：多人局两端配置须保持一致，推荐配合 [MpConfigSync](https://github.com/Twelve-eight/sts2-mpconfigsync) 自动同步主机配置。
@@ -24,7 +24,7 @@
 
 独立轻量修复包：解决同时安装 **Relic Reward Choices（遗物三选一）** 与 **Act 4 Heart** 时，跳过宝箱无法获得蓝钥匙的问题；与 Qurious Crafting - Relics 同装时自动按独立包优先去重，绝不双发钥匙。
 
-- **Current Version**: `0.1.3`（rebuilt & verified against Slay the Spire 2 **`v0.114.0`**, `min_game_version: 0.111.0`）
+- **Current Version**: `0.1.3`（built & verified against Slay the Spire 2 **`v0.114.0`**; `min_game_version: 0.111.0` is retained from earlier releases and **has not been runtime-verified on pre-`0.114.0` hosts (`[U]`)** — players on older game builds should upgrade to `v0.114.0` if load issues occur）
 - **Steam Workshop**: [3801352124](https://steamcommunity.com/sharedfiles/filedetails/?id=3801352124)
 - **Dependencies**: [BaseLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127) `>= 3.4.5`、[Relic Reward Choices](https://steamcommunity.com/sharedfiles/filedetails/?id=3795496596) `>= 0.3.4`、[Act 4 Heart](https://steamcommunity.com/sharedfiles/filedetails/?id=3747537811) `>= 1.1.7`（缺任一前置时自动休眠）
 

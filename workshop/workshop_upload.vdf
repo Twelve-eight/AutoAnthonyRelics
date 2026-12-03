@@ -81,6 +81,6 @@
 [h2]控制台验证 / Console test[/h2]
 
 局内按 ` 打开开发者控制台:[code]relic add QURIOUSCRAFTINGRELICS-CHAOS_RELIC005[/code]"
-	"changenote"		"v0.5.10: 将 RrcTreasureKeyCompat.EnabledGate 改为自动属性以消除独立包编译 CS0649 警告; 基于游戏宿主 v0.114.0 重新编译 (min_game_version 维持 0.111.0). 包含 v0.5.8-v0.5.9 全部改动与双包蓝钥匙去重修复."
+	"changenote"		"v0.5.10: 将 RrcTreasureKeyCompat.EnabledGate 改为自动属性以消除独立包编译 CS0649 警告; 基于游戏宿主 v0.114.0 重新编译与复核 (min_game_version 沿用 0.111.0, 其 IsAllowedInternal 覆写依赖较新宿主 API, 低于 v0.114.0 的旧宿主未实测且可能加载失败 [U], 旧版本请升级至 v0.114.0). 包含 v0.5.8-v0.5.9 全部改动与双包蓝钥匙去重修复."
 	"publishedfileid"		"3798163198"
 }
